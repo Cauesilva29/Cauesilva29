@@ -41,12 +41,6 @@ Me chamo Cauê, sou tecnólogo em Análise e desenvolvimento de sistemas, recent
 </div>
 
 ---
-## 🐍 Minhas contribuições
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cauesilva29/Cauesilva29/output/github-contribution-grid-snake-dark.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Cauesilva29/Cauesilva29/output/github-contribution-grid-snake.svg">
-</picture>
 
 <div align="center">
 
