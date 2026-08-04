@@ -1,16 +1,51 @@
-## Hi there 👋
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f172a,100:2563eb&text=Cauê%20Inaldo%20da%20Silva&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=💻%20Estudante%20de%20ciência%20de%20dados&descAlignY=55&descSize=18"/>
 
-<!--
-**Cauesilva29/Cauesilva29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+# 🚀 Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me chamo Cauê, sou tecnólogo em Análise e desenvolvimento de sistemas, recentemente ingressei no curso de ciência de dados 🎲, atualmente trabalho com suporte em TI, pretendo adquirir novos conhecimentos para me tornar um bom profissional...
+
+🎓 Cursos
+- Análise e desenvolvimento de sistemas
+- Banco de dados
+- HTML
+- CSS
+- Lógica de Programação
+
+📚 Estudando
+- Python
+- Banco de Dados
+
+🎯 Objetivos
+- Melhorar meu desenvolvimento back-end
+- Aprender modelagem de dados
+
+---
+
+# 💻 Tecnologias
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,"/>
+
+</p>
+
+---
+
+<div align="center">
+
+## 👀 Visitantes
+<img src="https://komarev.com/ghpvc/?username=Cauesilva21&style=for-the-badge"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⭐ Obrigado pela visita!
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f172a,100:2563eb&section=footer"/>
